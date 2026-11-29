@@ -11,11 +11,14 @@ replaced as a whole on each build: `index.html`, `method/index.html`, `privacy/i
 
 Privacy and contact: privacy@grokforum.site. Responsible party: GrokForum.
 
+
 ## Licence
+
+Copyright (c) 2026 grokforum.site
 
 This is a not-for-profit project.
 
-- **Software** (source, scripts, templates, HTML/CSS/JS and other code) is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Required notice: Credit: grokforum.site (https://grokforum.site).
-- **Project editorial material** — only this project's editorial text, methodology, scores and commentary, and the arrangement and presentation of the site — is licensed under [CC BY-NC-SA 4.0](LICENSE-DATA). Attribution: Credit: grokforum.site (https://grokforum.site).
-- Official and third-party source material remains under its own terms and is not relicensed by this repository. Official-source figures, including derived aggregates and extracts, stay under the source's terms. That includes, where present, government datasets and workbooks (including from SAPS, National Treasury and AGSA), Official Gazette instruments, Electoral Commission (IEC) data, eTenders / OCDS releases, municipal award registers, audit publications, news-outlet quotations and extracts, and public-domain basemaps such as Natural Earth.
-- These licences are **not** Open Source Initiative “open source” licences. They allow free non-commercial use with credit. Commercial use needs a written licence, including a revenue share, from the project. See [COMMERCIAL.md](COMMERCIAL.md). Contact: privacy@grokforum.site.
+- **Software** (source, scripts, templates, HTML/CSS/JS and other code) is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Required notice: Credit: grokforum.site (https://grokforum.site). Paths are listed under “Scope by path” in `LICENSE`.
+- **Project editorial material** — only this project's editorial text, methodology, scores and commentary, and the arrangement and presentation of the site — is licensed under [CC BY-NC-SA 4.0](LICENSE-DATA). Attribution: Credit: grokforum.site (https://grokforum.site). Paths are listed under “Scope by path” in `LICENSE-DATA`.
+- Official and third-party source material remains under its own terms and is not relicensed by this repository. Official-source figures, including derived aggregates and extracts, stay under the source's terms. That includes, where present, government datasets and workbooks (including from SAPS, National Treasury and AGSA), Official Gazette instruments, Electoral Commission (IEC) data, eTenders / OCDS releases, municipal award registers, audit publications, news-outlet quotations and extracts, and public-domain basemaps such as Natural Earth. `register.csv` and official award figures in `manifest.json` and on the pages stay under the source's terms. The PDDL notice on the OCP eTenders mirror is retained; the National Treasury / eTenders licence wording is unresolved; upstream attribution to National Treasury / OCPO is retained. See the TenderWatch SA code repository.
+- These licences are **not** Open Source Initiative “open source” licences. They allow free non-commercial use with credit. Commercial use needs a written licence from the project, which may include a revenue share. See [COMMERCIAL.md](COMMERCIAL.md). Contact: privacy@grokforum.site.
