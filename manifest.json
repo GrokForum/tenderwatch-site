@@ -1,13 +1,13 @@
 {
   "contact": "privacy@grokforum.site",
-  "content_sha256": "f9597b6fb39b73e7de930679ab27d5359b2bff0604ebfe3d5f9687dd7506f9ff",
+  "content_sha256": "adad84df484726b60011d4d3f72bfd7a355d99fc84867777bdda81722d7f5113",
   "etenders_retrieved": "2026-10-19",
   "files": {
-    "404.html": "26fdf3294d350be1076856d9f1c33999fb6615cf8d3980e4fa2a7b4c4c8b51fc",
-    "index.html": "04afe0df42831e25ea3d769711c4ee4ab399e63023cc8e503c90a63e595adadc",
-    "method/index.html": "a9b9e0a1a85db167d57e8eea2d137df4eb566c298e8073e7fa10ec1c90efb154",
-    "method/registration-numbers/index.html": "9d2bc890276bffbf2f0cbad2ac5145a759b2587398fa38a6e695ea31d25a065a",
-    "privacy/index.html": "62001e85eb440c00fed1279b19b26cbe19e59f873e8c7be84eefd858de4fe20e",
+    "404.html": "4b3d7a70578b01302ba345af70482bdc04be0e5b029233713ba63ecd1a8b2a9d",
+    "index.html": "8b62a37f4c3733308979c19677898f9c44897cda5225542ca79896cf55033435",
+    "method/index.html": "50da0c37ebadba6336ba13b6bdd71321fdcf33b52c26b80683450c9e10de2518",
+    "method/registration-numbers/index.html": "2fb88503b830f059f6d4f085dbbb1c6db6602a1d96abf40b6e4bcc47c979e324",
+    "privacy/index.html": "64bcc2d9a6926bc00926572e93f02d17609fed76eeb655fb84c28ac2cbf2517c",
     "register.csv": "6b5e9b5523a4106f49c9ae3922bcb0c20a21195c515db610e388a9c3b3fc7c89",
     "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
   },
