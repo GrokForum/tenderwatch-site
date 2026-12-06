@@ -1,6 +1,7 @@
 """Limited-JS tests for the published health line (owner ruling, 6 Dec 2026)."""
 from __future__ import annotations
 
+import hashlib
 import html
 import re
 from pathlib import Path
@@ -10,6 +11,8 @@ PRIVACY = "one self-hosted script that only shows how fresh the page is; it make
 ALLOWED_JS = ['health-line.js']
 HEALTH_SRC = '/health-line.js'
 EXACT_ONE = True
+
+HEALTH_LINE_JS_SHA256 = "13b0de885e0c6d225c07789da19987e960b9334fb62203344ffebf167d85c7e4"
 
 LIMITED_JS_BAN = (
     "fetch(",
@@ -41,7 +44,9 @@ def test_health_line_js_is_limited() -> None:
     js_path = ROOT / "assets" / "health-line.js"
     if not js_path.is_file():
         js_path = ROOT / "health-line.js"
-    js = js_path.read_text(encoding="utf-8")
+    js_bytes = js_path.read_bytes()
+    assert hashlib.sha256(js_bytes).hexdigest() == HEALTH_LINE_JS_SHA256
+    js = js_bytes.decode("utf-8")
     for token in LIMITED_JS_BAN:
         assert token not in js, token
     assert "https://" not in js
@@ -60,8 +65,16 @@ def test_health_line_js_is_limited() -> None:
         assert times, path
         for stamp in times:
             stamp = html.unescape(re.sub(r"<[^>]+>", "", stamp)).strip()
+            assert stamp, path
             if "SAST" in stamp:
                 assert stamp in vis, (path, stamp)
     wording = (ROOT / 'privacy/index.html').read_text(encoding="utf-8")
     assert PRIVACY in _visible(wording)
     assert "without it.." not in _visible(wording)
+
+
+def test_jekyll_config_excludes_tests() -> None:
+    """GitHub Pages runs Jekyll on this repo; tests/ must not be served."""
+    text = (ROOT / "_config.yml").read_text(encoding="utf-8")
+    assert "exclude:" in text
+    assert "tests/" in text
