@@ -12,7 +12,7 @@ ALLOWED_JS = ['health-line.js']
 HEALTH_SRC = '/health-line.js'
 EXACT_ONE = True
 
-HEALTH_LINE_JS_SHA256 = "13b0de885e0c6d225c07789da19987e960b9334fb62203344ffebf167d85c7e4"
+HEALTH_LINE_JS_SHA256 = "b6f3f7f30ad5c41b2cbf55419af9a39d817b943b4c1fd55ea717907629a00b94"
 
 LIMITED_JS_BAN = (
     "fetch(",
@@ -61,6 +61,9 @@ def test_health_line_js_is_limited() -> None:
             assert "http://" not in tag and "https://" not in tag
         vis = _visible(page)
         assert "Data last refreshed" in vis, path
+        assert 'data-cadence="weekly"' in page, path
+        assert 'data-grace-hours="24"' in page, path
+        assert "Expected every Friday." in vis, path
         times = re.findall(r"<time\b[^>]*>(.*?)</time>", page, flags=re.I | re.S)
         assert times, path
         for stamp in times:
