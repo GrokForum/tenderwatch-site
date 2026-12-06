@@ -22,3 +22,8 @@ Merge and deploy each need a named owner GO on a reviewed head.
 ## Follow-up (6 Dec 2026)
 
 Owner ruling: leave the health-line script for now if use stays limited. Visitor-facing wording is: one self-hosted script that only shows how fresh the page is; it makes no network calls and sets no cookies or storage; the date shows without it. Tests in this repository fail if those limits do not hold. A later RFC will describe a server-side heartbeat that can retire the script.
+
+
+## Follow-up (6 Dec 2026, wording typo)
+
+The privacy sentence had a double period after "without it". It now uses a single period. Tests fail if the typo returns.
