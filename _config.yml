@@ -1,3 +1,4 @@
 # TenderWatch SA public draft site. GitHub Pages runs Jekyll by default (no .nojekyll).
 exclude:
   - tests/
+  - changes/
