@@ -1,0 +1,23 @@
+# TenderWatch SA
+
+> A neutral, sourced public register of South African government tender awards and how established each winning supplier is, starting with the City of Cape Town.
+
+- Status: DRAFT (not indexed; robots.txt Disallow: /; noindex, nofollow)
+- Licence: Software: AGPL-3.0. Data and text: CC BY-SA 4.0. Closed or proprietary use requires a written agreement (see COMMERCIAL.md). Official and third-party source material remains under its own terms.
+- Static HTML. Drafts are labelled. Indicators are patterns in the public record, not findings about anyone (E&OE).
+- Contact: privacy@grokforum.site
+
+## Pages
+
+- [Register](https://tenderwatch.grokforum.site/): the award register.
+- [Sources and method](https://tenderwatch.grokforum.site/method/): sources, matching rules, indicators and fact labels.
+- [Registration numbers](https://tenderwatch.grokforum.site/method/registration-numbers/): how the registration year is read.
+- [Privacy notice](https://tenderwatch.grokforum.site/privacy/): privacy notice, including the watch-site privacy rules.
+- [Sitemap](https://tenderwatch.grokforum.site/sitemap.xml): the public pages of this draft.
+
+## Data
+
+- [Award register (CSV)](https://tenderwatch.grokforum.site/register.csv): the same rows and cells as the register table.
+- [Site manifest (JSON)](https://tenderwatch.grokforum.site/manifest.json): freshness, row counts and file hashes.
+- [Buyer geography (JSON)](https://tenderwatch.grokforum.site/buyers_geo.json): buyers joined to the shared geography key.
+- [Watch dataset catalogue](https://watch.grokforum.site/data/index.json): all Watch sites.

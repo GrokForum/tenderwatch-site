@@ -1,0 +1,35 @@
+{
+  "buyers": [
+    {
+      "buyer": "City of Cape Town",
+      "geo_reason": null,
+      "geo_status": "matched",
+      "match_basis": "reference_name",
+      "mdb_code": "CPT",
+      "mdb_vintage": "2021",
+      "municipality_category": "A",
+      "province_code": "WC"
+    }
+  ],
+  "geo_ref": {
+    "commit_sha": "5174759ec5e18638d671f523521a4ebffddc5503",
+    "mdb_vintage": "2021",
+    "sha256": "894b02c625438898dac9c7cf544f0425cd8fd76c7ae383a7c9ad88269cd12a7b",
+    "source_repo": "GrokForum/watch-directory",
+    "tag": "geo-v1.0.0"
+  },
+  "schema": "tenderwatch.buyers-geo/v1",
+  "status": "DRAFT",
+  "summary": {
+    "buyers_by_province": {
+      "WC": 1
+    },
+    "buyers_total": 1,
+    "matched": 1,
+    "not_municipal": 0,
+    "provinces_covered": [
+      "WC"
+    ],
+    "unmatched_municipal": 0
+  }
+}

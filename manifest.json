@@ -1,18 +1,40 @@
 {
+  "cadence_days": 7,
   "contact": "privacy@grokforum.site",
-  "content_sha256": "27bf310e9e555d8593b95aca2e0f9b08a9824f3f980fe27d689c48a7c1d05ba4",
+  "content_sha256": "447ed3790f2137278581abbb77d9b5ad65d943261ec091356c4a23ed792d4b8c",
+  "data_as_of": "2026-10-19",
   "data_cadence": "weekly",
   "data_refreshed_sast": "2026-10-19T00:00:00+02:00",
   "etenders_retrieved": "2026-10-19",
   "files": {
     "404.html": "9b7c1685cc13aca22a53d2fabf4502a148564afeefa48cbca0375ceea3995cda",
+    "buyers_geo.json": "ba74a8ec6f109637b5ab6d8b965f4e2fa5b8a4563d30808307846d70090ac6ad",
     "health-line.js": "b6f3f7f30ad5c41b2cbf55419af9a39d817b943b4c1fd55ea717907629a00b94",
     "index.html": "f9b80c8af24365ce175eda2aa00834aa89c4187ce24350ace7784a050dedddb4",
-    "method/index.html": "0448ab4e23d92845b67b40cf18331bd5d6851398806e1965a8b5cd81836fbd06",
+    "llms.txt": "44b5236bdcc9d5351778a8febdada75dc43b6f8b2dae259f2206b14c72bd5e7e",
+    "method/index.html": "650edcb506bfbc4c518943ab2e3b5e8a09032ad70b90f92728f9ef80255597df",
     "method/registration-numbers/index.html": "50bd8e353eb4e5364d7c4946892a9d9aa84ad9b955031d0ce94209f30cd4b55b",
-    "privacy/index.html": "ca75c66b9e120d05853bddaf0554f5ab70ee77feb27db1c566d1e24f1e77d085",
+    "privacy/index.html": "faadcaa15df2d031245380557838718bce9a7bf67584c3c53c65061fff2f747a",
     "register.csv": "6b5e9b5523a4106f49c9ae3922bcb0c20a21195c515db610e388a9c3b3fc7c89",
-    "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+    "robots.txt": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1",
+    "sitemap.xml": "a5d9a4b11ab3c0787eab9cec7161c23e4efb1bf6d1e7ad0c16b956dd1668d7bd"
+  },
+  "geo_join": {
+    "buyers_by_province": {
+      "WC": 1
+    },
+    "buyers_total": 1,
+    "matched": 1,
+    "not_municipal": 0,
+    "provinces_covered": [
+      "WC"
+    ],
+    "unmatched_municipal": 0
+  },
+  "geo_ref": {
+    "commit_sha": "5174759ec5e18638d671f523521a4ebffddc5503",
+    "mdb_vintage": "2021",
+    "tag": "geo-v1.0.0"
   },
   "group_counts": {
     "held": 10,
@@ -21,11 +43,17 @@
     "unmasked": 56,
     "withheld": 6
   },
+  "indexable": false,
   "input_sha256": "f3b8044d0282468ede4b23d6affcead70a2150d066cb38a46a38755bdba1b5ed",
+  "licence_code": "AGPL-3.0",
+  "licence_data": "CC BY-SA 4.0",
+  "manifest_url": "https://tenderwatch.grokforum.site/manifest.json",
+  "methodology_url": "https://tenderwatch.grokforum.site/method/",
   "responsible_party": "GrokForum",
   "rows_total": 291,
   "rules": "CHG-TW-004 revision 7 and 8; built by CHG-TW-006",
   "site": "TenderWatch SA",
+  "site_id": "tenderwatch",
   "status": "DRAFT",
   "year_counts": {
     "Row withheld (no cell)": 6,
