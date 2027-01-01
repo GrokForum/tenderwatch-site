@@ -12,7 +12,7 @@ Add a read-only check for pull requests, assign ownership of repository automati
 ## Files
 
 - `.github/CODEOWNERS`: assigns `/.github/` to `@GrokForum`.
-- `.github/workflows/pr-check.yml`: runs the job `pr-check / build-and-test` on pull requests to `main` and manually. It uses a fresh checkout, rejects environment files, drafts, private evidence and other local-only files, installs hash-pinned dependencies, builds and runs tests. Actions are pinned to commit SHAs, checkout does not persist credentials, permissions are limited to reading contents, the job has a timeout, and a newer run cancels an older run for the same pull request. It never deploys or uploads artifacts.
+- `.github/workflows/pr-check.yml`: runs the job `pr-check / build-and-test` on pull requests to `main` and manually. It uses a fresh checkout, rejects environment files, unpublished drafts, private evidence and other files that must not be committed, installs hash-pinned dependencies, builds and runs tests. Actions are pinned to commit SHAs, checkout does not persist credentials, permissions are limited to reading contents, the job has a timeout, and a newer run cancels an older run for the same pull request. It never deploys or uploads artifacts.
 - `.github/requirements-ci.txt`: the same hash-pinned test dependencies used by `GrokForum/tenderwatch-sa`.
 - `_config.yml`: adds `LICENSE`, `LICENSE-DATA`, `COMMERCIAL.md` and `README.md` to the exclusions, retaining `tests/` and `changes/`.
 - `tests/test_pr_check.py`: tests the workflow, local-only file checks, exclusions and manifest integrity.
