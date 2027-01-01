@@ -2,3 +2,7 @@
 exclude:
   - tests/
   - changes/
+  - LICENSE
+  - LICENSE-DATA
+  - COMMERCIAL.md
+  - README.md
